@@ -1,0 +1,11 @@
+name = "huangjiajiuye-website"
+compatibility_date = "2026-06-30"
+main = "worker.js"
+
+[assets]
+directory = "./production"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+
+binding = "ASSETS"
+run_worker_first = ["/baidu_verify_codeva-eOcnR8SlEX.html"]

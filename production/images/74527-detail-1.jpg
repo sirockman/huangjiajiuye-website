@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error>
+  <Code>NoSuchKey</Code>
+  <Message>The specified key does not exist.</Message>
+  <RequestId>6A2C2B948A5660393099E1D6</RequestId>
+  <HostId>fmsc525.oss-cn-hangzhou.aliyuncs.com</HostId>
+  <Key>upload/418/20250708/fc88d7081002e3229b52c7c2e51113bb.jpg</Key>
+  <EC>0026-00000001</EC>
+  <RecommendDoc>https://api.aliyun.com/troubleshoot?q=0026-00000001</RecommendDoc>
+</Error>
