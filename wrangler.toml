@@ -8,4 +8,9 @@ html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
 
 binding = "ASSETS"
-run_worker_first = ["/baidu_verify_codeva-eOcnR8SlEX.html"]
+run_worker_first = ["/api/lead", "/baidu_verify_codeva-eOcnR8SlEX.html"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "huangjia-leads"
+database_id = "4500f4c8-6381-4df5-9e1a-1ca2fe2a2dd5"
