@@ -833,6 +833,8 @@
       .activity-card:hover img { transform: none; }
     }
   </style>
+  <link rel="stylesheet" href="./css/zhenjiang.css?v=2">
+  <script src="./js/zhenjiang.js?v=2" defer></script>
 </head>
 <body>
 
@@ -850,6 +852,7 @@
       <nav class="hj-desktop-nav" aria-label="主导航">
         <a href="./index.html">首页</a>
         <a href="./culture.html">皇驾文化</a>
+        <a href="#concert">皇驾旧影</a>
         <a href="./products.html">产品中心</a>
         <a href="./about.html">公司简介</a>
       </nav>
@@ -863,6 +866,7 @@
   <nav class="hj-mobile-nav" id="mobileNav" aria-label="主导航">
     <a href="./index.html">首页</a>
     <a href="./culture.html">皇驾文化</a>
+        <a href="#concert">皇驾旧影</a>
     <a href="./products.html">产品中心</a>
     <a href="./about.html">公司简介</a>
   </nav>
@@ -1028,8 +1032,62 @@
         <div class="section-head center reveal">
           <p class="kicker">BRAND ACTIVITIES</p>
           <h2>品牌活动与市场推广</h2>
-          <p class="body-copy">皇驾贡酒冠名喜乐铺子相声社，携手德云社举办专场演出；业务遍及全国各省市，户外广告覆盖街道、公交站、火车站等核心场景。</p>
+          <p class="body-copy">从巡回演唱会到相声专场，重温皇驾贡酒与观众相聚的夜晚。</p>
         </div>
+
+        <section id="concert" data-recorded-year="2007" class="zj" aria-labelledby="zj-title">
+          <div class="zj-heading">
+            <span>皇驾旧影</span>
+            <h3 id="zj-title">皇驾贡酒全国巡回演唱会</h3>
+            <p>现场原声<span>修复选段</span></p>
+          </div>
+          <div class="zj-body">
+            <div class="zj-screen">
+              <video id="zj-video" width="768" height="576" playsinline webkit-playsinline preload="none"
+                poster="./media/zhenjiang-2007/stage.jpg" aria-label="皇驾贡酒全国巡回演唱会合辑"></video>
+              <button type="button" class="zj-start" aria-label="播放演唱会合辑">
+                <svg viewBox="0 0 64 64" width="70" height="70" aria-hidden="true">
+                  <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1.5" fill="#221212" fill-opacity=".68"/>
+                  <path fill="currentColor" d="M26 20L45 32 26 44Z"/>
+                </svg>
+              </button>
+              <span class="zj-label" hidden></span>
+            </div>
+            <div class="zj-list" role="group" aria-label="演唱会选集">
+              <button type="button" data-film="live" aria-pressed="true" aria-controls="zj-video" aria-label="播放演唱会合辑 · 五组现场精选">
+                <img loading="lazy" width="72" height="54" src="./media/zhenjiang-2007/stage.jpg" alt="">
+                <span><strong>演唱会合辑</strong><small>五组现场精选</small></span>
+                <time>01:48</time>
+              </button>
+              <button type="button" data-film="twins" aria-pressed="false" aria-controls="zj-video" aria-label="播放Twins · 星光游乐园">
+                <img loading="lazy" width="72" height="54" src="./media/zhenjiang-2007/twins.jpg" alt="">
+                <span><strong>Twins</strong><small>星光游乐园</small></span>
+                <time>00:27</time>
+              </button>
+              <button type="button" data-film="zhang" aria-pressed="false" aria-controls="zj-video" aria-label="播放张信哲 · 做你的男人">
+                <img loading="lazy" width="72" height="54" src="./media/zhenjiang-2007/zhang.jpg" alt="">
+                <span><strong>张信哲</strong><small>做你的男人</small></span>
+                <time>00:51</time>
+              </button>
+              <button type="button" data-film="fan" aria-pressed="false" aria-controls="zj-video" aria-label="播放范冰冰 · 飞鸟">
+                <img loading="lazy" width="72" height="54" src="./media/zhenjiang-2007/fan.jpg" alt="">
+                <span><strong>范冰冰</strong><small>飞鸟</small></span>
+                <time>00:39</time>
+              </button>
+              <button type="button" data-film="tang" aria-pressed="false" aria-controls="zj-video" aria-label="播放唐朝乐队 · 开场演出">
+                <img loading="lazy" width="72" height="54" src="./media/zhenjiang-2007/tang.jpg" alt="">
+                <span><strong>唐朝乐队</strong><small>开场演出</small></span>
+                <time>00:35</time>
+              </button>
+              <button type="button" data-film="flowers" aria-pressed="false" aria-controls="zj-video" aria-label="播放花儿乐队 · 嘻唰唰">
+                <img loading="lazy" width="72" height="54" src="./media/zhenjiang-2007/flowers.jpg" alt="">
+                <span><strong>花儿乐队</strong><small>嘻唰唰</small></span>
+                <time>00:39</time>
+              </button>
+            </div>
+          </div>
+          <div class="zj-error" role="status" hidden>暂时无法播放，请重试或<a href="./media/zhenjiang-2007/live.mp4">直接打开视频</a>。</div>
+        </section>
         <div class="activity-grid">
           <article class="activity-card reveal">
             <div class="activity-img-wrap">
@@ -1124,6 +1182,7 @@
           <h4>快速导航</h4>
           <a href="./index.html">首页</a>
           <a href="./culture.html">皇驾文化</a>
+        <a href="#concert">皇驾旧影</a>
           <a href="./products.html">产品中心</a>
           <a href="./about.html">公司简介</a>
         </div>
